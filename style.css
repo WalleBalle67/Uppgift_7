@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  background: #222;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 15px;
+  font-family: Arial, sans-serif;
+}
+
+.parent {
+  background: lightblue;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.one {
+  background: plum;
+  padding: 20px;
+}
+
+.two {
+  background: salmon;
+  padding: 20px;
+}
+
+.three {
+  background: lightgreen;
+  padding: 20px;
+}
+
+main {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
